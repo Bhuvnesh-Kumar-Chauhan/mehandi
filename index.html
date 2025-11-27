@@ -1,0 +1,1644 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonu Elegance - Exquisite Mehandi Designs</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        :root {
+            --primary: #8b4513;
+            --secondary: #d2691e;
+            --accent: #f4a460;
+            --light: #fef9f3;
+            --dark: #3c2a1e;
+            --gold: #d4af37;
+        }
+
+        body {
+            background-color: var(--light);
+            color: var(--dark);
+            overflow-x: hidden;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: rgba(254, 249, 243, 0.95);
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+            position: fixed;
+            width: 100%;
+            z-index: 1000;
+            padding: 15px 5%;
+            transition: all 0.4s ease;
+        }
+
+        header.scrolled {
+            padding: 10px 5%;
+            background-color: rgba(254, 249, 243, 0.98);
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo h1 {
+            font-size: 28px;
+            color: var(--primary);
+            margin-left: 10px;
+            font-family: 'Dancing Script', cursive;
+            font-weight: 700;
+        }
+
+        .logo i {
+            font-size: 32px;
+            color: var(--secondary);
+            animation: rotate 10s linear infinite;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li {
+            margin: 0 15px;
+            position: relative;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: var(--primary);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+                url('https://images.unsplash.com/photo-1606800052052-a08af7148866?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23f4a460' fill-opacity='0.1' fill-rule='evenodd'/%3E%3C/svg%3E");
+            animation: floatBackground 60s linear infinite;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            animation: fadeIn 1.5s ease;
+            z-index: 1;
+        }
+
+        .hero h2 {
+            font-size: 52px;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+            font-family: 'Dancing Script', cursive;
+            font-weight: 700;
+            animation: textGlow 3s ease-in-out infinite alternate;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 30px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 30px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: 0.5s;
+        }
+
+        .btn:hover::before {
+            left: 100%;
+        }
+
+        .btn:hover {
+            background-color: var(--secondary);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        /* About Section */
+        .about {
+            padding: 100px 5%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            background: linear-gradient(to right, var(--light) 50%, #fff8f0 50%);
+        }
+
+        .about-content {
+            flex: 1;
+            min-width: 300px;
+            padding: 20px;
+        }
+
+        .about h2 {
+            font-size: 36px;
+            color: var(--primary);
+            margin-bottom: 20px;
+            position: relative;
+            font-family: 'Dancing Script', cursive;
+        }
+
+        .about h2::after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 3px;
+            background-color: var(--secondary);
+            bottom: -10px;
+            left: 0;
+        }
+
+        .about p {
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .about-image {
+            flex: 1;
+            min-width: 300px;
+            padding: 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        .about-image::before {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border: 2px solid var(--accent);
+            top: -15px;
+            left: -15px;
+            z-index: -1;
+            border-radius: 10px;
+        }
+
+        .about-image img {
+            max-width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            animation: float 3s ease-in-out infinite;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 100px 5%;
+            background-color: #fff8f0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .services::before {
+            content: '';
+            position: absolute;
+            width: 200px;
+            height: 200px;
+            background: var(--accent);
+            border-radius: 50%;
+            top: -100px;
+            right: -100px;
+            opacity: 0.1;
+        }
+
+        .services::after {
+            content: '';
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: var(--primary);
+            border-radius: 50%;
+            bottom: -150px;
+            left: -150px;
+            opacity: 0.1;
+        }
+
+        .section-title {
+            font-size: 36px;
+            color: var(--primary);
+            margin-bottom: 50px;
+            position: relative;
+            display: inline-block;
+            font-family: 'Dancing Script', cursive;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 3px;
+            background-color: var(--secondary);
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .services-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .service-card {
+            background-color: white;
+            border-radius: 10px;
+            padding: 30px 20px;
+            width: 300px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            opacity: 0;
+            transform: translateY(30px);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 100%;
+            background: var(--primary);
+            transform: scaleY(0);
+            transition: transform 0.3s ease;
+        }
+
+        .service-card:hover::before {
+            transform: scaleY(1);
+        }
+
+        .service-card.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .service-icon {
+            font-size: 50px;
+            color: var(--primary);
+            margin-bottom: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover .service-icon {
+            transform: scale(1.2) rotate(10deg);
+            color: var(--secondary);
+        }
+
+        .service-card h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: var(--dark);
+        }
+
+        .service-card p {
+            font-size: 16px;
+            line-height: 1.6;
+            color: #666;
+        }
+
+        /* Design Categories Section */
+        .categories {
+            padding: 100px 5%;
+            text-align: center;
+            background: linear-gradient(to bottom, var(--light), #fff8f0);
+        }
+
+        .categories-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .category-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.4s ease;
+            opacity: 0;
+            transform: translateY(30px);
+            position: relative;
+        }
+
+        .category-card.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .category-card:hover {
+            transform: translateY(-10px) scale(1.03);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .category-img {
+            height: 200px;
+            overflow: hidden;
+        }
+
+        .category-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: all 0.5s ease;
+        }
+
+        .category-card:hover .category-img img {
+            transform: scale(1.1);
+        }
+
+        .category-content {
+            padding: 20px;
+        }
+
+        .category-content h3 {
+            font-size: 22px;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+
+        .category-content p {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.5;
+        }
+
+        /* Gallery Section */
+        .gallery {
+            padding: 100px 5%;
+            text-align: center;
+            background-color: #fff8f0;
+            position: relative;
+        }
+
+        .gallery::before {
+            content: '';
+            position: absolute;
+            width: 150px;
+            height: 150px;
+            background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%238b4513' d='M12,2A10,10 0 0,1 22,12A10,10 0 0,1 12,22A10,10 0 0,1 2,12A10,10 0 0,1 12,2M12,4A8,8 0 0,0 4,12C4,14.09 4.8,16 6.11,17.41L9.88,9.88L17.41,6.11C16,4.8 14.09,4 12,4M12,20A8,8 0 0,0 20,12C20,9.91 19.2,8 17.89,6.59L14.12,14.12L6.59,17.89C8,19.2 9.91,20 12,20M12,12L11.23,11.23L9.7,14.3L12,12M12,12L12.77,12.77L14.3,9.7L12,12Z'/%3E%3C/svg%3E");
+            top: 50px;
+            right: 50px;
+            opacity: 0.1;
+            animation: rotate 20s linear infinite;
+        }
+
+        .gallery-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 50px;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            height: 300px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            opacity: 0;
+            transform: scale(0.9);
+            transition: all 0.5s ease;
+        }
+
+        .gallery-item.visible {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: all 0.5s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(139, 69, 19, 0.8);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: all 0.3s ease;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        .gallery-overlay h3 {
+            color: white;
+            font-size: 24px;
+            text-align: center;
+            transform: translateY(20px);
+            transition: all 0.3s ease;
+        }
+
+        .gallery-item:hover .gallery-overlay h3 {
+            transform: translateY(0);
+        }
+
+        /* Testimonials Section */
+        .testimonials {
+            padding: 100px 5%;
+            background-color: var(--light);
+            text-align: center;
+            position: relative;
+        }
+
+        .testimonials::after {
+            content: '';
+            position: absolute;
+            width: 200px;
+            height: 200px;
+            background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23d2691e' d='M12,17.27L18.18,21L16.54,13.97L22,9.24L14.81,8.62L12,2L9.19,8.62L2,9.24L7.45,13.97L5.82,21L12,17.27Z'/%3E%3C/svg%3E");
+            bottom: 50px;
+            left: 50px;
+            opacity: 0.1;
+            animation: pulse 2s ease-in-out infinite alternate;
+        }
+
+        .testimonial-container {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .testimonial-slide {
+            background-color: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            margin: 0 20px;
+            opacity: 0;
+            transition: all 0.5s ease;
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+        }
+
+        .testimonial-slide.active {
+            opacity: 1;
+            position: relative;
+        }
+
+        .testimonial-text {
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            font-style: italic;
+            position: relative;
+        }
+
+        .testimonial-text::before,
+        .testimonial-text::after {
+            content: '"';
+            font-size: 40px;
+            color: var(--accent);
+            position: absolute;
+            opacity: 0.5;
+        }
+
+        .testimonial-text::before {
+            top: -20px;
+            left: -10px;
+        }
+
+        .testimonial-text::after {
+            bottom: -40px;
+            right: -10px;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .author-img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin-right: 15px;
+            border: 2px solid var(--accent);
+        }
+
+        .author-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .author-info h4 {
+            font-size: 20px;
+            color: var(--primary);
+        }
+
+        .author-info p {
+            font-size: 14px;
+            color: #666;
+        }
+
+        .testimonial-nav {
+            display: flex;
+            justify-content: center;
+            margin-top: 30px;
+        }
+
+        .testimonial-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: #ddd;
+            margin: 0 5px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .testimonial-dot.active {
+            background-color: var(--primary);
+            transform: scale(1.2);
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 100px 5%;
+            text-align: center;
+            background: linear-gradient(to right, #fff8f0, var(--light));
+        }
+
+        .contact-container {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .contact-info {
+            flex: 1;
+            min-width: 300px;
+            text-align: left;
+            padding: 20px;
+        }
+
+        .contact-info h3 {
+            font-size: 24px;
+            color: var(--primary);
+            margin-bottom: 20px;
+            font-family: 'Dancing Script', cursive;
+        }
+
+        .contact-info p {
+            font-size: 18px;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+
+        .contact-info i {
+            margin-right: 10px;
+            color: var(--secondary);
+            font-size: 20px;
+        }
+
+        .contact-form {
+            flex: 1;
+            min-width: 300px;
+            padding: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            border-color: var(--primary);
+            outline: none;
+            box-shadow: 0 0 0 2px rgba(139, 69, 19, 0.2);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: white;
+            padding: 50px 5% 20px;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-section {
+            flex: 1;
+            min-width: 250px;
+            margin-bottom: 30px;
+        }
+
+        .footer-section h3 {
+            font-size: 22px;
+            margin-bottom: 20px;
+            color: var(--accent);
+            font-family: 'Dancing Script', cursive;
+        }
+
+        .footer-section p {
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: #ddd;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent);
+            padding-left: 5px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+        }
+
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: white;
+            font-size: 18px;
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background-color: var(--accent);
+            transform: translateY(-5px);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            margin-top: 30px;
+        }
+
+        /* Floating Buttons */
+        .floating-buttons {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            z-index: 1000;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .floating-btn {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            color: white;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            animation: riseUp 0.5s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .floating-btn::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.2);
+            top: -100%;
+            left: 0;
+            transition: all 0.3s ease;
+        }
+
+        .floating-btn:hover::after {
+            top: 0;
+        }
+
+        .floating-btn:hover {
+            transform: scale(1.1);
+        }
+
+        .whatsapp-btn {
+            background-color: #25D366;
+        }
+
+        .phone-btn {
+            background-color: var(--primary);
+        }
+
+        /* Address Link Styles */
+        .address-link {
+            color: var(--dark);
+            text-decoration: none;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .address-link:hover {
+            color: var(--primary);
+            text-decoration: underline;
+        }
+
+        .address-link::after {
+            content: '\f3c5';
+            font-family: 'Font Awesome 5 Free';
+            font-weight: 900;
+            margin-left: 8px;
+            font-size: 14px;
+            opacity: 0.7;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-15px);
+            }
+
+            100% {
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes riseUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        @keyframes textGlow {
+            from {
+                text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+            }
+
+            to {
+                text-shadow: 2px 2px 20px rgba(244, 164, 96, 0.8), 0 0 30px rgba(244, 164, 96, 0.6);
+            }
+        }
+
+        @keyframes floatBackground {
+            from {
+                transform: translateY(0);
+            }
+
+            to {
+                transform: translateY(-100px);
+            }
+        }
+
+        @keyframes pulse {
+            from {
+                transform: scale(1);
+            }
+
+            to {
+                transform: scale(1.1);
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+            }
+
+            .nav-links {
+                margin-top: 20px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .nav-links li {
+                margin: 5px 10px;
+            }
+
+            .hero h2 {
+                font-size: 36px;
+            }
+
+            .hero p {
+                font-size: 18px;
+            }
+
+            .about,
+            .contact-container {
+                flex-direction: column;
+            }
+
+            .floating-buttons {
+                right: 10px;
+                bottom: 10px;
+            }
+
+            .floating-btn {
+                width: 50px;
+                height: 50px;
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header -->
+    <header id="header">
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fas fa-hands"></i>
+                <h1>Sonu Elegance</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#categories">Designs</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h2>Exquisite Mehandi Designs</h2>
+            <p>Transform your hands with beautiful henna artistry that tells your unique story</p>
+            <a href="#contact" class="btn">Book Appointment</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-content">
+            <h2>About Our Artistry</h2>
+            <p>With over 10 years of experience, our skilled artists create stunning mehandi designs that blend
+                traditional patterns with contemporary styles. Each design is carefully crafted to reflect your
+                personality and the occasion.</p>
+            <p>We use only the highest quality natural henna that ensures a rich, dark stain that lasts for weeks. Our
+                commitment to hygiene and customer satisfaction sets us apart in the industry.</p>
+            <a href="#gallery" class="btn">View Our Work</a>
+        </div>
+        <div class="about-image">
+            <img src="images/IMG-20251108-WA0000.jpg" alt="Mehandi Artist at Work">
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <h2 class="section-title">Our Services</h2>
+        <div class="services-container">
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-hands"></i>
+                </div>
+                <h3>Bridal Mehandi</h3>
+                <p>Elaborate and intricate designs for the bride, covering hands, arms, and feet with personalized
+                    elements.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-hand-holding-heart"></i>
+                </div>
+                <h3>Festival Special</h3>
+                <p>Traditional designs perfect for festivals like Diwali, Eid, Karva Chauth, and other celebrations.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-star"></i>
+                </div>
+                <h3>Contemporary Designs</h3>
+                <p>Modern and trendy patterns that blend traditional elements with contemporary aesthetics.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-baby"></i>
+                </div>
+                <h3>Baby Shower Mehandi</h3>
+                <p>Delicate and meaningful designs celebrating the upcoming arrival of a new family member.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-gem"></i>
+                </div>
+                <h3>Luxury Packages</h3>
+                <p>Premium services including custom designs, faster application, and special aftercare products.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design Categories Section -->
+    <section class="categories" id="categories">
+        <h2 class="section-title">Mehandi Design Categories</h2>
+        <div class="categories-container">
+            <div class="category-card">
+                <div class="category-img">
+                    <img src="images/IMG-20251108-WA0001.jpg" alt="Arabic Mehandi">
+                </div>
+                <div class="category-content">
+                    <h3>Arabic Designs</h3>
+                    <p>Flowing patterns with floral motifs and bold lines that create a striking appearance.</p>
+                </div>
+            </div>
+            <div class="category-card">
+                <div class="category-img">
+                    <img src="images/IMG-20251108-WA0002.jpg" alt="Indian Mehandi">
+                </div>
+                <div class="category-content">
+                    <h3>Indian Designs</h3>
+                    <p>Intricate patterns with peacocks, flowers, and detailed motifs for traditional occasions.</p>
+                </div>
+            </div>
+            <div class="category-card">
+                <div class="category-img">
+                    <img src="images/IMG-20251108-WA0003.jpg" alt="Modern Mehandi">
+                </div>
+                <div class="category-content">
+                    <h3>Modern Designs</h3>
+                    <p>Contemporary patterns with geometric shapes, minimalistic elements, and abstract art.</p>
+                </div>
+            </div>
+            <div class="category-card">
+                <div class="category-img">
+                    <img src="images/IMG-20251108-WA0004.jpg" alt="Bridal Mehandi">
+                </div>
+                <div class="category-content">
+                    <h3>Bridal Designs</h3>
+                    <p>Elaborate patterns covering hands and feet with personalized elements for the special day.</p>
+                </div>
+            </div>
+            <div class="category-card">
+                <div class="category-img">
+                    <img src="images/IMG-20251108-WA0005.jpg" alt="Festival Mehandi">
+                </div>
+                <div class="category-content">
+                    <h3>Festival Designs</h3>
+                    <p>Traditional patterns perfect for celebrations like Diwali, Eid, and other festive occasions.</p>
+                </div>
+            </div>
+            <div class="category-card">
+                <div class="category-img">
+                    <img src="images/IMG-20251108-WA0006.jpg" alt="Glitter Mehandi">
+                </div>
+                <div class="category-content">
+                    <h3>Glitter & Stone</h3>
+                    <p>Enhanced designs with glitter, stones, and colored mehandi for a glamorous look.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <h2 class="section-title">Our Gallery</h2>
+        <div class="gallery-container">
+            <div class="gallery-item">
+                <img src="images/IMG-20251108-WA0007.jpg" alt="Bridal Mehandi Design">
+                <div class="gallery-overlay">
+                    <h3>Bridal Design</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/IMG-20251108-WA0008.jpg" alt="Traditional Design">
+                <div class="gallery-overlay">
+                    <h3>Traditional Pattern</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/IMG-20251108-WA0009.jpg" alt="Modern Design">
+                <div class="gallery-overlay">
+                    <h3>Modern Style</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/IMG-20251108-WA0010.jpg" alt="Festival Design">
+                <div class="gallery-overlay">
+                    <h3>Festival Special</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/IMG-20251108-WA0011.jpg" alt="Arabic Design">
+                <div class="gallery-overlay">
+                    <h3>Arabic Style</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/IMG-20251108-WA0012.jpg" alt="Intricate Design">
+                <div class="gallery-overlay">
+                    <h3>Intricate Pattern</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/IMG-20251108-WA0013.jpg" alt="Bridal Mehandi Design">
+                <div class="gallery-overlay">
+                    <h3>Bridal Design</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/IMG-20251108-WA0014.jpg" alt="Traditional Design">
+                <div class="gallery-overlay">
+                    <h3>Traditional Pattern</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/IMG-20251108-WA0015.jpg" alt="Modern Design">
+                <div class="gallery-overlay">
+                    <h3>Modern Style</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/IMG-20251108-WA0016.jpg" alt="Festival Design">
+                <div class="gallery-overlay">
+                    <h3>Festival Special</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/IMG-20251108-WA0017.jpg" alt="Arabic Design">
+                <div class="gallery-overlay">
+                    <h3>Arabic Style</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/IMG-20251108-WA0018.jpg" alt="Intricate Design">
+                <div class="gallery-overlay">
+                    <h3>Intricate Pattern</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/IMG-20251108-WA0019.jpg" alt="Bridal Mehandi Design">
+                <div class="gallery-overlay">
+                    <h3>Bridal Design</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/IMG-20251108-WA0020.jpg" alt="Traditional Design">
+                <div class="gallery-overlay">
+                    <h3>Traditional Pattern</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/IMG-20251108-WA0021.jpg" alt="Modern Design">
+                <div class="gallery-overlay">
+                    <h3>Modern Style</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/IMG-20251108-WA0022.jpg" alt="Festival Design">
+                <div class="gallery-overlay">
+                    <h3>Festival Special</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/IMG-20251108-WA0023.jpg" alt="Arabic Design">
+                <div class="gallery-overlay">
+                    <h3>Arabic Style</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/IMG-20251108-WA0024.jpg" alt="Intricate Design">
+                <div class="gallery-overlay">
+                    <h3>Intricate Pattern</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/IMG-20251108-WA0025.jpg" alt="Bridal Mehandi Design">
+                <div class="gallery-overlay">
+                    <h3>Bridal Design</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/IMG-20251108-WA0026.jpg" alt="Traditional Design">
+                <div class="gallery-overlay">
+                    <h3>Traditional Pattern</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/IMG-20251108-WA0027.jpg" alt="Modern Design">
+                <div class="gallery-overlay">
+                    <h3>Modern Style</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/IMG-20251108-WA0028.jpg" alt="Festival Design">
+                <div class="gallery-overlay">
+                    <h3>Festival Special</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/IMG-20251108-WA0029.jpg" alt="Arabic Design">
+                <div class="gallery-overlay">
+                    <h3>Arabic Style</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/IMG-20251108-WA0030.jpg" alt="Intricate Design">
+                <div class="gallery-overlay">
+                    <h3>Intricate Pattern</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/IMG-20251108-WA0031.jpg" alt="Arabic Design">
+                <div class="gallery-overlay">
+                    <h3>Arabic Style</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/IMG-20251108-WA0032.jpg" alt="Intricate Design">
+                <div class="gallery-overlay">
+                    <h3>Intricate Pattern</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/IMG-20251108-WA0033.jpg" alt="Bridal Mehandi Design">
+                <div class="gallery-overlay">
+                    <h3>Bridal Design</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/IMG-20251108-WA0034.jpg" alt="Traditional Design">
+                <div class="gallery-overlay">
+                    <h3>Traditional Pattern</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/IMG-20251108-WA0035.jpg" alt="Modern Design">
+                <div class="gallery-overlay">
+                    <h3>Modern Style</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/IMG-20251108-WA0036.jpg" alt="Festival Design">
+                <div class="gallery-overlay">
+                    <h3>Festival Special</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/IMG-20251108-WA0037.jpg" alt="Arabic Design">
+                <div class="gallery-overlay">
+                    <h3>Arabic Style</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/IMG-20251108-WA0038.jpg" alt="Intricate Design">
+                <div class="gallery-overlay">
+                    <h3>Intricate Pattern</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <h2 class="section-title">Client Testimonials</h2>
+        <div class="testimonial-container">
+            <div class="testimonial-slide active">
+                <p class="testimonial-text">"The mehandi artist was incredibly talented and patient. My bridal mehandi
+                    turned out even more beautiful than I imagined. The design was intricate and the color was perfect.
+                    Highly recommended!"</p>
+                <div class="testimonial-author">
+                    <div class="author-img">
+                        <img src="https://randomuser.me/api/portraits/women/39.jpg" alt="Priya Sharma">
+                    </div>
+                    <div class="author-info">
+                        <h4>Priya Sharma</h4>
+                        <p>Bride</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-slide">
+                <p class="testimonial-text">"I've been getting mehandi done for every festival for years, and this is by
+                    far the best experience I've had. The designs are unique and the artists are so creative. Will
+                    definitely come back!"</p>
+                <div class="testimonial-author">
+                    <div class="author-img">
+                        <img src="https://randomuser.me/api/portraits/women/49.jpg" alt="Neha Patel">
+                    </div>
+                    <div class="author-info">
+                        <h4>Neha Patel</h4>
+                        <p>Regular Client</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-slide">
+                <p class="testimonial-text">"For my sister's baby shower, we booked their services and were amazed by
+                    the delicate designs they created. All the guests loved their mehandi. Thank you for making the day
+                    special!"</p>
+                <div class="testimonial-author">
+                    <div class="author-img">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Anjali Gupta">
+                    </div>
+                    <div class="author-info">
+                        <h4>Anjali Gupta</h4>
+                        <p>Baby Shower Host</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-nav">
+                <div class="testimonial-dot active"></div>
+                <div class="testimonial-dot"></div>
+                <div class="testimonial-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2 class="section-title">Contact Us</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Get In Touch</h3>
+                <p><i class="fas fa-map-marker-alt"></i>
+                    <span class="address-link" onclick="openGoogleMaps()">Ramnagar Ranikhet road Jim Corbett Uttarakhand
+                        244715, India</span>
+                </p>
+                <p><i class="fas fa-phone"></i> +91 7017474022</p>
+                <p><i class="fas fa-envelope"></i> info@sonuelegance.com</p>
+                <p><i class="fas fa-clock"></i> Mon-Sun: 10:00 AM - 8:00 PM</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="contact-form">
+                <form action="php/mailer.php" method="POST">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" name="name" id="name" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" name="email" id="email" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Your Phone</label>
+                        <input type="tel" name="phone" id="phone" placeholder="Enter your phone number" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Service Interested In</label>
+                        <select name="service" id="service" required> <!-- Added name attribute -->
+                            <option value="">Select a service</option>
+                            <option value="bridal">Bridal Mehandi</option>
+                            <option value="festival">Festival Special</option>
+                            <option value="contemporary">Contemporary Designs</option>
+                            <option value="baby-shower">Baby Shower Mehandi</option>
+                            <option value="luxury">Luxury Package</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea name="message" id="message" rows="4" placeholder="Tell us about your requirements"
+                            required></textarea> <!-- Added name attribute -->
+                    </div>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Sonu Elegance</h3>
+                <p>Creating beautiful henna artistry since 2010. We specialize in traditional and contemporary mehandi
+                    designs for all occasions.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#categories">Designs</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Bridal Mehandi</a></li>
+                    <li><a href="#">Festival Special</a></li>
+                    <li><a href="#">Contemporary Designs</a></li>
+                    <li><a href="#">Baby Shower Mehandi</a></li>
+                    <li><a href="#">Luxury Packages</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Newsletter</h3>
+                <p>Subscribe to get updates on new designs and special offers.</p>
+                <form>
+                    <input type="email" placeholder="Your email address"
+                        style="width: 100%; padding: 10px; margin-bottom: 10px; border-radius: 5px; border: none;">
+                    <button type="submit" class="btn" style="width: 100%;">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2025 Sonu Elegance. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <div class="floating-buttons">
+        <div class="floating-btn whatsapp-btn" onclick="window.open('https://wa.me/917017474022', '_blank')">
+            <i class="fab fa-whatsapp"></i>
+        </div>
+        <div class="floating-btn phone-btn" onclick="window.location.href='tel:+917017474022'">
+            <i class="fas fa-phone"></i>
+        </div>
+    </div>
+
+    <script>
+        // Function to open Google Maps in a new tab
+        function openGoogleMaps() {
+            // Replace with your actual address or coordinates
+            const address = "Ramnagar Ranikhet road Jim Corbett Uttarakhand 244715, India";
+            const encodedAddress = encodeURIComponent(address);
+            const googleMapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodedAddress}`;
+
+            // Open Google Maps in a new tab
+            window.open(googleMapsUrl, '_blank');
+        }
+
+        // Scroll animations
+        document.addEventListener('DOMContentLoaded', function () {
+            // Header scroll effect
+            const header = document.getElementById('header');
+            window.addEventListener('scroll', function () {
+                if (window.scrollY > 50) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+            });
+
+            // Service cards animation
+            const serviceCards = document.querySelectorAll('.service-card');
+            const categoryCards = document.querySelectorAll('.category-card');
+            const galleryItems = document.querySelectorAll('.gallery-item');
+
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver(function (entries, observer) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, observerOptions);
+
+            serviceCards.forEach(card => {
+                observer.observe(card);
+            });
+
+            categoryCards.forEach(card => {
+                observer.observe(card);
+            });
+
+            galleryItems.forEach(item => {
+                observer.observe(item);
+            });
+
+            // Testimonial slider
+            const testimonialSlides = document.querySelectorAll('.testimonial-slide');
+            const testimonialDots = document.querySelectorAll('.testimonial-dot');
+            let currentSlide = 0;
+
+            function showSlide(n) {
+                testimonialSlides.forEach(slide => {
+                    slide.classList.remove('active');
+                });
+                testimonialDots.forEach(dot => {
+                    dot.classList.remove('active');
+                });
+
+                currentSlide = (n + testimonialSlides.length) % testimonialSlides.length;
+
+                testimonialSlides[currentSlide].classList.add('active');
+                testimonialDots[currentSlide].classList.add('active');
+            }
+
+            testimonialDots.forEach((dot, index) => {
+                dot.addEventListener('click', () => {
+                    showSlide(index);
+                });
+            });
+
+            // Auto slide testimonials
+            setInterval(() => {
+                showSlide(currentSlide + 1);
+            }, 5000);
+
+            // Smooth scrolling for navigation links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
